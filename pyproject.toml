@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-data-factory"
+version = "0.1.0"
+description = "Deterministic business-agent data generation and verified replay"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {file = "LICENSE"}
+keywords = ["agents", "tool-use", "sft", "grpo", "llm", "evaluation"]
+
+[project.optional-dependencies]
+fetch = ["requests>=2.31"]
+
+[project.scripts]
+agentic-factory = "agentic_factory.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agentic_factory*"]
